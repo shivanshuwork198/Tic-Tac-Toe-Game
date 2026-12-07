@@ -1,0 +1,19 @@
+# Compiled executables
+TicTacToe
+TicTacToe.exe
+*.out
+a.exe
+
+# Object and compiler-generated files
+*.o
+*.obj
+*.exe
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
